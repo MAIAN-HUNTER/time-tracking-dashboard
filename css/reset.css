@@ -1,0 +1,14 @@
+@font-face {
+    font-family: 'rubik';
+    src: url('../fonts/Rubik-Light.ttf');
+}
+body{
+    font-size: 12px;
+    font-family: 'rubik';
+    color: white;
+}
+
+:root{
+--avatar: hsl(246, 80%, 60%);
+--bg: hsl(235, 45%, 61%);
+}

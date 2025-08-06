@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/reset.css">
+  
+  <title>Frontend Mentor | Time tracking dashboard</title>
+
+  <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style>
+  <script defer src="./data.json"></script>
+</head>
+<body>
+<section class="tracker">
+
+  <section class="tracker-menu">
+  <div class="tracker-owner">
+    <img src="/images/image-jeremy.png" alt="image-jeremy" class="tracker-owner-img">
+    <div class="tracker-owner-container">
+      <p>Report for</p>
+      <h1>Jeremy 
+        Robson</h1>
+    </div>
+  </div>
+  <div class="tracker-options">
+    <button class="tracker-option" data-option="daily">
+      Daily
+    </button>
+    <button class="tracker-option" data-option="weekly">
+      Weekly
+    </button>
+    <button class="tracker-option" data-option="monthly">
+      Monthly    
+    </button>
+  </div>
+  </section>
+  
+  <section class="tracker-activity work">
+      <div class="activity-bg">
+        <img src="./images/icon-work.svg" alt="">
+      </div>
+      <div class="activity-info">
+        <header class="activity-header">
+          <h2 class="activity-name">
+            Work
+          </h2>
+        <button class="activity-options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+            fill="#BBC0FF"
+            fill-rule="evenodd"/>
+          </svg>
+        </button>
+        </header>
+        <div class="activity-timeframes">
+          <h3 class="activity-name">
+            32hrs
+          </h3>
+          <div class="activity-previous-timeframes">
+          <p class="time-window">
+            Last Week - 36hrs
+          </p>
+          
+          </div>
+        </div>
+      </div>  
+    </section>
+
+     <section class="tracker-activity play">
+      <div class="activity-bg">
+        <img src="./images/icon-play.svg" alt="">
+      </div>
+      <div class="activity-info">
+        <header class="activity-header">
+          <h2 class="activity-name">
+            Play
+          </h2>
+        <button class="activity-options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+            fill="#BBC0FF"
+            fill-rule="evenodd"/>
+          </svg>
+        </button>
+        </header>
+        <div class="activity-timeframes">
+          <h3 class="activity-name">
+            10hrs
+          </h3>
+          <div class="activity-previous-timeframes">
+          <p class="time-window">
+            Last Week - 8hrs
+          </p>
+          
+          </div>
+        </div>
+      </div>  
+    </section>
+
+     <section class="tracker-activity study">
+      <div class="activity-bg">
+        <img src="./images/icon-study.svg" alt="">
+      </div>
+      <div class="activity-info">
+        <header class="activity-header">
+          <h2 class="activity-name">
+            Study
+          </h2>
+        <button class="activity-options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+            fill="#BBC0FF"
+            fill-rule="evenodd"/>
+          </svg>
+        </button>
+        </header>
+        <div class="activity-timeframes">
+          <h3 class="activity-name">
+            4hrs
+          </h3>
+          <div class="activity-previous-timeframes">
+          <p class="time-window">
+            Last Week - 7hrs
+          </p>
+          
+          </div>
+        </div>
+      </div>  
+    </section>
+
+     <section class="tracker-activity exercise">
+      <div class="activity-bg">
+        <img src="./images/icon-exercise.svg" alt="">
+      </div>
+      <div class="activity-info">
+        <header class="activity-header">
+          <h2 class="activity-name">
+            Exercise
+          </h2>
+        <button class="activity-options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+            fill="#BBC0FF"
+            fill-rule="evenodd"/>
+          </svg>
+        </button>
+        </header>
+        <div class="activity-timeframes">
+          <h3 class="activity-name">
+            4hrs
+          </h3>
+          <div class="activity-previous-timeframes">
+          <p class="time-window">
+            Last Week - 5hrs
+          </p>
+          
+          </div>
+        </div>
+      </div>  
+    </section>
+
+     <section class="tracker-activity social">
+      <div class="activity-bg">
+        <img src="./images/icon-social.svg" alt="">
+      </div>
+      <div class="activity-info">
+        <header class="activity-header">
+          <h2 class="activity-name">
+            Social
+          </h2>
+        <button class="activity-options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+            fill="#BBC0FF"
+            fill-rule="evenodd"/>
+          </svg>
+        </button>
+        </header>
+        <div class="activity-timeframes">
+          <h3 class="activity-name">
+            5hrs
+          </h3>
+          <div class="activity-previous-timeframes">
+          <p class="time-window">
+            Last Week - 10hrs
+          </p>
+          
+          </div>
+        </div>
+      </div>  
+    </section>
+
+     <section class="tracker-activity selfcare">
+      <div class="activity-bg">
+        <img src="./images/icon-self-care.svg" alt="">
+      </div>
+      <div class="activity-info">
+        <header class="activity-header">
+          <h2 class="activity-name">
+            Self Care
+          </h2>
+        <button class="activity-options">
+          <svg xmlns="http://www.w3.org/2000/svg" width="21" height="5"><path d="M2.5 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Zm8 0a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5Z"
+            fill="#BBC0FF"
+            fill-rule="evenodd"/>
+          </svg>
+        </button>
+        </header>
+        <div class="activity-timeframes">
+          <h3 class="activity-name">
+            2hrs
+          </h3>
+          <div class="activity-previous-timeframes">
+          <p class="time-window">
+            Last Week - 2hrs
+          </p>
+          
+          </div>
+        </div>
+      </div>  
+    </section>
+</section>  
+  <script src="./index.js"></script>
+</body>
+</html>
